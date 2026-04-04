@@ -48,11 +48,7 @@ Detailed project documentation is available in the [`docs/`](./docs) directory:
 
 - [Project Overview](docs/overview.md)
 - [System Architecture](docs/architecture.md)
-- [Database Design](docs/database-design.md)
-- [API Integration](docs/api-integration.md)
-- [Deployment Details](docs/deployment.md)
-- [Limitations](docs/limitations.md)
-- [Future Scope](docs/future-scope.md)
+- [Database Design](docs/database-design.md) 
 
 --
 
