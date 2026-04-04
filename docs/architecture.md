@@ -71,7 +71,7 @@ maintaining clear control flows and data consistency.
 
 **Database:** MySQL (SQL)
 
-**Server Environment:** XAMPP (Apache + MySQL, localhost)
+**Server Environment:** XAMPP (localhost)
 
 **External Services:**
 
